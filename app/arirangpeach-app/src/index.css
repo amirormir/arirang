@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-noir: #070707;
+  --color-surface: #0e0e0e;
+  --color-surface-elevated: #141414;
+  --color-blanc: #ede9e3;
+  --color-text-primary: rgba(237, 233, 227, 0.92);
+  --color-text-secondary: rgba(237, 233, 227, 0.50);
+  --color-text-tertiary: rgba(237, 233, 227, 0.28);
+  --color-vermillon: #c8102e;
+  --color-border: rgba(255, 255, 255, 0.07);
+  --color-border-subtle: rgba(255, 255, 255, 0.04);
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-text-primary);
+  background-color: var(--color-noir);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(200, 16, 46, 0.25);
+  color: var(--color-blanc);
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+html {
+  scrollbar-width: none;
+}
+
+@keyframes marqueeUp {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-50%); }
+}
+
+@keyframes orbBreathe {
+  0%, 100% { transform: scale(1); opacity: 0.6; }
+  50% { transform: scale(1.2); opacity: 1; }
+}

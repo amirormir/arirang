@@ -1,0 +1,16 @@
+export const TRACKLIST = [
+  { id: 1, title: "Body to Body" },
+  { id: 2, title: "Hooligan" },
+  { id: 3, title: "Aliens" },
+  { id: 4, title: "FYA" },
+  { id: 5, title: "2.0" },
+  { id: 6, title: "No. 29" },
+  { id: 7, title: "SWIM" },
+  { id: 8, title: "Merry Go Round" },
+  { id: 9, title: "NORMAL" },
+  { id: 10, title: "Like Animals" },
+  { id: 11, title: "they don't know 'bout us" },
+  { id: 12, title: "One More Night" },
+  { id: 13, title: "Please" },
+  { id: 14, title: "Into the Sun" },
+];
